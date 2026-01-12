@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Dynamic Gallery</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>Галерея зображень</h1>
+
+<form id="imageForm">
+    <input type="text" id="imageUrl" placeholder="URL зображення" required>
+    <input type="text" id="imageDesc" placeholder="Опис" required>
+    <button type="submit">Додати</button>
+</form>
+
+<div id="gallery"></div>
+
+<div id="lightbox" class="hidden">
+    <button id="prev">←</button>
+    <img id="lightboxImage">
+    <p id="lightboxDesc"></p>
+    <button id="next">→</button>
+    <span id="close">✖</span>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
