@@ -1,0 +1,119 @@
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 20px;
+    background-color: #f7f7f7;
+    color: #333;
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.filters {
+    margin-top: 10px;
+}
+
+.input-container {
+    display: flex;
+    gap: 10px;
+}
+
+#task-input {
+    width: 100%;
+    padding: 8px;
+    font-size: 14px;
+}
+
+#add-task {
+    padding: 8px 12px;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+#tasks-list {
+    list-style: none;
+    padding: 0;
+    margin-top: 20px;
+}
+
+#tasks-list li {
+    background: #fff;
+    margin-bottom: 8px;
+    padding: 8px 12px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-radius: 4px;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+}
+
+#tasks-list li span {
+    flex: 1;
+}
+
+#tasks-list li button {
+    margin-left: 5px;
+    padding: 4px 8px;
+    font-size: 12px;
+    cursor: pointer;
+    border: none;
+    border-radius: 3px;
+    background-color: #007BFF;
+    color: #fff;
+}
+
+#tasks-list li button.delete {
+    background-color: #dc3545;
+}
+
+/* --- Фільтри --- */
+button[data-filter] {
+    margin-right: 5px;
+    padding: 6px 12px;
+    font-size: 12px;
+    cursor: pointer;
+    border: none;
+    border-radius: 3px;
+    background-color: #6c757d;
+    color: #fff;
+}
+
+button[data-filter]:hover {
+    background-color: #5a6268;
+}
+
+/* --- Календар --- */
+.calendar {
+    border-collapse: collapse;
+    margin: 20px auto;
+    width: 100%;
+    max-width: 400px;
+}
+
+.calendar th, .calendar td {
+    border: 1px solid #ccc;
+    text-align: center;
+    padding: 8px;
+    width: 14.28%;
+}
+
+.calendar .day {
+    cursor: pointer;
+    background-color: #fff;
+}
+
+.calendar .day:hover {
+    background-color: #007BFF;
+    color: #fff;
+}
+
+.calendar .day.active {
+    background-color: #28a745;
+    color: #fff;
+}
+
+.calendar .empty {
+    background-color: #f0f0f0;
+}
